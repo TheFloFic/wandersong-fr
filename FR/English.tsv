@@ -5204,7 +5204,7 @@
 5744	objHero	Je peux utiliser l'épée| et pas toi.	
 5745	objHero	C'est comme ça que ça marche.	
 5746	objBard	Pourquoi utiliser l'épée fait de toi un héros?	
-5747	objHero	Parce{shake}|QUE| {quake}{shake 1.2}C'EST{shake}|| COMME ÇA QUE |{shake 1.2}{quake}ÇA MARCHE!{/shake}	
+5747	objHero	Parce{shake}| QUE| {quake}{shake 1.2}C'EST{shake}|| COMME ÇA QUE |{shake 1.2}{quake}ÇA MARCHE!{/shake}	
 5748	objHero	Heh!|| Écoute...| c'est pas grave.	
 5749	objHero	Je m'en fiche si tu penses que je suis le Héros ou pas.	
 5750	objHero	Ça a pas d'importance.	
